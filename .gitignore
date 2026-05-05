@@ -1,0 +1,9 @@
+build/
+*.o
+*.a
+*.out
+hft_main
+hft_benchmark
+hft_tests
+hft_stress
+.DS_Store
